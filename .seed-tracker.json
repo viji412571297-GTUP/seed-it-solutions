@@ -289,8 +289,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.45-check-vowel-or-consonant",
       "lastSolvedAt": "2026-12-18T15:10:48.572Z"
+    },
+    "Q0.46": {
+      "questionId": "Q0.46",
+      "title": "Classify Character Type",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.46-classify-character-type",
+      "lastSolvedAt": "2026-12-18T15:10:53.843Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T15:10:48.572Z"
+  "lastSynced": "2026-12-18T15:10:53.843Z"
 }
