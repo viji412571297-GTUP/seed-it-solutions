@@ -15,9 +15,9 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-18 | [Q0.28 - Maximum of Three Numbers using Ternary](./Problems/Level-1/General/Q0.28-maximum-of-three-numbers-using-ternary) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.28-maximum-of-three-numbers-using-ternary) |
 | 2026-12-18 | [Q0.32 - Odd or Even Parity Check](./Problems/Level-1/General/Q0.32-odd-or-even-parity-check) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.32-odd-or-even-parity-check) |
 | 2026-12-18 | [Q0.35 - Check Divisibility by 3](./Problems/Level-1/General/Q0.35-check-divisibility-by-3) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.35-check-divisibility-by-3) |
-| 2026-12-18 | [Q0.28 - Maximum of Three Numbers using Ternary](./Problems/Level-1/General/Q0.28-maximum-of-three-numbers-using-ternary) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.28-maximum-of-three-numbers-using-ternary) |
 | 2026-12-18 | [Q0.48 - Simple Arithmetic Expression Evaluator](./Problems/Level-1/General/Q0.48-simple-arithmetic-expression-evaluator) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.48-simple-arithmetic-expression-evaluator) |
 | 2026-12-18 | [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) |
 | 2026-12-18 | [Q0.3 - Print Percent Symbols](./Problems/Level-1/General/Q0.3-print-percent-symbols) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.3-print-percent-symbols) |
